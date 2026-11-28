@@ -53,4 +53,12 @@ For example:
 - Filesystem persistence depends on the host's available tools and permissions.
 - Actual model benchmarking requires access to the models being compared; theoretical review is not an execution benchmark.
 
-With 💜 from สุริยันต์
+---
+
+**Need a specialist agent tailored to your project?**
+
+PURPUR Software builds custom AI agents designed around your specific requirements, project and workflows.
+
+Get in touch to discuss your needs.
+
+**With 💜 from สุริยันต์**
