@@ -57,7 +57,7 @@ For example:
 
 **Need a specialist agent tailored to your project?**
 
-PURPUR Software builds custom AI agents designed around your specific requirements, project and workflows.
+PURPUR Software builds custom AI agents designed around your specific requirements, projects and workflows.
 
 Get in touch to discuss your needs.
 
