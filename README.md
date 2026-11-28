@@ -22,7 +22,7 @@ Claude Code uses its own subagent tool names and frontmatter conventions. Create
 
 `.claude/agents/generic-prompt-engineer.md`
 
-Use the prompt body from `generic-prompt-engineer.md`, but adapt the YAML frontmatter to Claude Code's subagent format. In particular, map the tools to Claude Code's native names (for example, `Read`, `Edit`, `Grep`, and `Glob`) and set an appropriate model/effort for your environment. Do not assume the Copilot/CODE! frontmatter is a drop-in Claude Code configuration.
+Use the prompt body from `generic-prompt-engineer.md`, but adapt the YAML frontmatter to Claude Code's subagent format. In particular, map the tools to Claude Code's native names (for example, `Read`, `Edit`, `Grep`, and `Glob`) and set an appropriate model/effort for your environment. Do not assume the Copilot frontmatter is a drop-in Claude Code configuration.
 
 ## Quick'n Dirty — use it in any chat
 
