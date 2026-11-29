@@ -12,15 +12,15 @@ systematically rather than simply rewording them.
 
 ## What it does
 
--   **CREATE** --- Develop new prompts through structured analysis and
+-   **CREATE** - Develop new prompts through structured analysis and
     iterative refinement.
--   **AUDIT** --- Evaluate prompt quality and identify weaknesses,
+-   **AUDIT** - Evaluate prompt quality and identify weaknesses,
     contradictions, ambiguities, and potential failure modes.
--   **OPTIMIZE** --- Improve existing prompts while preserving their
+-   **OPTIMIZE** - Improve existing prompts while preserving their
     original intent and requirements.
--   **BENCHMARK** --- Design and run scenario-based evaluations to
+-   **BENCHMARK** - Design and run scenario-based evaluations to
     compare prompt performance where model execution is available.
--   **QUALITY GATE** --- Check whether prompts meet defined quality
+-   **QUALITY GATE** - Check whether prompts meet defined quality
     standards before finalization.
 
 **Project-agnostic. Model-independent. Designed for reliability.**
@@ -121,7 +121,7 @@ Do not overwrite or otherwise modify `generic-prompt-engineer.md`.
 Review the generated definition and test it in the target platform
 before relying on it.
 
-## Quick'n Dirty --- use it in any chat
+## Quick'n Dirty - use it in any chat
 
 No agent setup required:
 
