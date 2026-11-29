@@ -1,6 +1,6 @@
 # Generic Prompt Engineer
 
-**Version:** 1.20.0  
+**Version:** 1.22.0
 A project-agnostic AI agent for creating, auditing, optimizing, benchmarking, and maintaining reliable prompts.
 
 ## Choose how to use it
