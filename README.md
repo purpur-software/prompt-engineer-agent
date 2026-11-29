@@ -2,8 +2,8 @@
 
 **Version:** 1.22.0
 
-A specialized, project-agnostic AI agent for creating, auditing,
-optimizing, benchmarking, and maintaining reliable prompts.
+A specialized, project-agnostic AI agent for **creating**, **auditing**,
+**optimizing**, **benchmarking**, and **maintaining** reliable prompts.
 
 PURPUR Prompt Engineer applies structured prompt engineering principles
 to turn ideas and requirements into clear, robust, and
