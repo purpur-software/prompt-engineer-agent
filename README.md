@@ -12,54 +12,72 @@ The goal isn't simply to produce better-written prompts. It's to engineer reliab
 
 ## What it does
 
-- **CREATE** - Develop new prompts through structured requirements analysis, architectural design, and iterative refinement.
-- **AUDIT** - Evaluate prompt quality and identify weaknesses, contradictions, ambiguities, and potential failure modes.
-- **OPTIMIZE** - Improve existing prompts while preserving their original intent, requirements, and constraints.
-- **BENCHMARK** - Design and run scenario-based evaluations to compare prompt performance where model execution is available.
-- **QUALITY GATE** - Check whether prompts meet defined quality standards before finalization.
+- **CREATE** — Develop new prompts through structured requirements analysis, architectural design, and iterative refinement.
+- **AUDIT** — Evaluate prompt quality and identify weaknesses, contradictions, ambiguities, and potential failure modes.
+- **OPTIMIZE** — Improve existing prompts while preserving their original intent, requirements, and constraints.
+- **BENCHMARK** — Design and run scenario-based evaluations to compare prompt performance where model execution is available.
+- **QUALITY GATE** — Check whether prompts meet defined quality standards before finalization.
 
 **Project-agnostic. Model-independent. Engineering-driven. Designed for reliability.**
 
-## Choose how to use it
+## Choose your platform
+
+PURPUR Prompt Engineer includes ready-to-use agent definitions for three major AI coding environments.
 
 ### GitHub Copilot (VS Code)
 
-1. Copy `generic-prompt-engineer.md` into your repository at:
+**Included:** `.github/agents/generic-prompt-engineer.agent.md`
 
-   `.github/agents/generic-prompt-engineer.agent.md`
-
+1. Copy the included `.github/agents/generic-prompt-engineer.agent.md` into the corresponding `.github/agents/` directory of your repository.
 2. Open Copilot Chat and select **Generic Prompt Engineer** from the agent picker.
-
 3. Start with "What is your role?" and go from there.
 
-If your Copilot version does not expose the agent, check that custom agents are enabled and that the file is in the workspace-level `.github/agents/` directory.
+If the agent does not appear, check that custom agents are enabled and that the file is located in your workspace-level `.github/agents/` directory.
 
 ### Claude Code
 
-Claude Code uses its own subagent format. Create:
+**Included:** `.claude/agents/generic-prompt-engineer.md`
 
-`.claude/agents/generic-prompt-engineer.md`
-
-Use the conversion prompt below to adapt the canonical agent definition to Claude Code. The result should preserve the original instructions while adapting the YAML frontmatter, tool names, and platform-specific capabilities.
+1. Copy the included agent definition into the corresponding `.claude/agents/` directory of your project.
+2. Start Claude Code.
+3. Invoke the agent using `@generic-prompt-engineer` or select it through the available subagent workflow.
 
 ### OpenAI Codex
 
-Codex supports custom agents through standalone TOML files. Create:
+**Included:** `.codex/agents/generic-prompt-engineer.toml`
 
-`.codex/agents/generic-prompt-engineer.toml`
-
-Use the conversion prompt below to transform the canonical definition into Codex's native format. The generated TOML should include the required agent metadata and place the agent's instructions in `developer_instructions`.
+1. Copy the included TOML definition into the corresponding `.codex/agents/` directory of your project.
+2. Start Codex.
+3. Select or invoke `generic-prompt-engineer` as a custom agent.
 
 Codex also supports `AGENTS.md` for general project instructions. This is separate from a custom agent definition.
 
+## Canonical source and platform adaptations
+
+The file `generic-prompt-engineer.md` is the canonical source definition.
+
+The platform-specific versions are adaptations of this source, designed to preserve its workflows, principles, quality standards, and constraints while using each platform's native agent configuration format.
+
+The canonical definition remains the source of truth. When updating the agent:
+
+1. Update the canonical definition first.
+2. Adapt the changes to each supported platform.
+3. Verify platform-specific metadata, tools, and capabilities.
+4. Check that all workflows and important constraints remain represented.
+5. Test the updated agents in their respective environments.
+
+Platform-specific versions are self-contained and do not require the canonical source file at runtime.
+
 ## Convert the agent definition
 
-The file `generic-prompt-engineer.md` is the canonical source. Use the following prompt with an AI coding assistant to generate a platform-specific version.
+Want to use PURPUR Prompt Engineer on another platform or maintain an additional integration?
+
+Use the following prompt with an AI coding assistant to generate a platform-specific version.
 
 ### Conversion prompt
 
 ```text
-I want to convert my Generic Prompt Engineer agent definition into a native agent for [CLAUDE CODE / OPENAI CODEX].
+I want to convert my Generic Prompt Engineer agent definition into a native agent for [TARGET PLATFORM].
 
 Read the complete canonical source definition in `generic-prompt-engineer.md`.
 
@@ -73,15 +91,16 @@ REQUIREMENTS
 4. Adapt filesystem operations, persistence mechanisms, and interaction patterns to the target platform.
 5. Remove platform-specific references that do not apply to the target environment.
 6. Resolve technical incompatibilities without silently dropping functionality. Document any unavoidable limitations.
-7. Consult the latest official documentation for the target platform's agent configuration, supported frontmatter or TOML fields, tools, and capabilities.
+7. Consult the latest official documentation for the target platform's agent configuration, supported frontmatter or configuration fields, tools, and capabilities.
 8. Keep the resulting definition self-contained and usable without requiring the canonical source file at runtime.
 9. Avoid unnecessary rewrites or simplifications. Preserve the source's intent, structure, and level of detail.
 10. Do not modify the canonical source definition.
 
 PLATFORM-SPECIFIC OUTPUT
 
-- Claude Code: create `.claude/agents/generic-prompt-engineer.md` using Claude Code's supported Markdown and YAML frontmatter conventions.
-- OpenAI Codex: create `.codex/agents/generic-prompt-engineer.toml` using Codex's supported TOML schema. Put the agent's operational instructions in `developer_instructions`.
+Determine the correct native agent format and installation path for the target platform.
+
+Use the platform's supported configuration conventions, including its metadata, tool declarations, and instruction fields.
 
 VALIDATION
 
@@ -95,7 +114,7 @@ DELIVERABLES
 
 1. The complete, ready-to-use agent definition at the platform-specific path.
 2. A concise summary of the adaptations made.
-3. Any platform-specific installation or activation instructions.
+3. Platform-specific installation and activation instructions.
 4. A list of limitations or behavior changes, if any.
 
 Do not overwrite or otherwise modify `generic-prompt-engineer.md`.
@@ -103,9 +122,9 @@ Do not overwrite or otherwise modify `generic-prompt-engineer.md`.
 
 Review the generated definition and test it in the target platform before relying on it.
 
-## Quick'n Dirty - use it in any chat
+## Quick Start — Use it in any chat
 
-No agent setup required:
+No agent installation required.
 
 1. Open ChatGPT, Claude, DeepSeek, or another LLM chat.
 2. Paste the complete contents of `generic-prompt-engineer.md` as the first message.
