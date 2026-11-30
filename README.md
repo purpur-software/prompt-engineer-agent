@@ -28,7 +28,7 @@ PURPUR Prompt Engineer includes ready-to-use agent definitions for three major A
 
 **Included:** `.github/agents/generic-prompt-engineer.agent.md`
 
-1. Copy the included `.github/agents/generic-prompt-engineer.agent.md` into the corresponding `.github/agents/` directory of your repository.
+1. Copy the included agent definition into the `.github/agents/` directory of your repository.
 2. Open Copilot Chat and select **Generic Prompt Engineer** from the agent picker.
 3. Start with "What is your role?" and go from there.
 
@@ -38,19 +38,33 @@ If the agent does not appear, check that custom agents are enabled and that the 
 
 **Included:** `.claude/agents/generic-prompt-engineer.md`
 
-1. Copy the included agent definition into the corresponding `.claude/agents/` directory of your project.
+1. Copy the included agent definition into the `.claude/agents/` directory of your project.
 2. Start Claude Code.
-3. Invoke the agent using `@generic-prompt-engineer` or select it through the available subagent workflow.
+3. Select or invoke the agent through Claude Code's available subagent workflow.
 
 ### OpenAI Codex
 
 **Included:** `.codex/agents/generic-prompt-engineer.toml`
 
-1. Copy the included TOML definition into the corresponding `.codex/agents/` directory of your project.
+1. Copy the included TOML definition into the `.codex/agents/` directory of your project.
 2. Start Codex.
 3. Select or invoke `generic-prompt-engineer` as a custom agent.
 
 Codex also supports `AGENTS.md` for general project instructions. This is separate from a custom agent definition.
+
+## Competitive Comparison
+
+Want to see how PURPUR Prompt Engineer compares against other prompt engineering agents?
+
+Use this prompt with any LLM chat:
+
+```text
+Compare prompt engineer agents on github to (https://raw.githubusercontent.com/purpur-software/prompt-engineer-agent/refs/heads/main/generic-prompt-engineer.md). Give me a compact list with ratings (1 to 10). The environment is professional prompt engineering (only prompt engineering) for software development with multiple teams.
+```
+
+**Tip:** Run the same evaluation with different AI models to compare their assessments.
+
+The results depend on the model, available research capabilities, and quality of the evidence. Treat ratings as independent assessments, not objective benchmark results.
 
 ## Canonical source and platform adaptations
 
