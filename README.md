@@ -19,7 +19,7 @@ PURPUR Prompt Engineer transforms high-level intent into structured, actionable,
 
 **Spend less time writing instructions. Spend more time building software.**
 
-## Why PURPUR?
+## Why PURPUR Prompt Engineer?
 
 Most prompt-engineering assistants focus on improving wording. PURPUR focuses on improving the quality of instructions that AI agents actually execute.
 
