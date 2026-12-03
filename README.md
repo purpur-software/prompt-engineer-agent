@@ -1,20 +1,25 @@
 # PURPUR Prompt Engineer
 
-**Professional prompt engineering for AI-driven software development teams.**
+**Professional prompt engineering for reliable AI agent workflows.**
 
-PURPUR Prompt Engineer is a specialized agent for creating, auditing and optimizing prompts and agent definitions in professional multi-team software development environments.
+PURPUR Prompt Engineer is a specialized agent for creating, evaluating, auditing, and optimizing prompts and agent definitions. It is designed for professional software development environments where quality, consistency, and traceability matter.
 
-### What makes it different?
+## Why PURPUR?
 
-- **Specialized:** Focuses exclusively on prompt engineering.
-- **Quality-driven:** Challenges assumptions and identifies weaknesses instead of simply agreeing.
-- **Model-aware:** Considers the capabilities and limitations of different AI models.
-- **Traceable:** Uses clear criteria, structured reviews and quality gates.
-- **Reusable:** Designed for consistent use across projects and teams.
+Most prompt-engineering assistants focus on improving wording. PURPUR focuses on improving the quality of instructions that AI agents actually execute.
 
-### Independent AI Evaluations
+- **Dedicated focus** — Exclusively prompt engineering. No code implementation, feature development, or workflow execution.
+- **Critical by design** — Challenges assumptions, identifies weaknesses, and distinguishes genuine problems from unnecessary improvements.
+- **Systematic AUDIT** — Evaluates prompt quality, execution feasibility, and verification reliability using structured criteria.
+- **Model-aware** — Considers the capabilities and limitations of different AI models.
+- **Traceable revisions** — Supports versioned prompts, documented decisions, audit results, and revision history.
+- **Team-ready** — Promotes consistent prompt engineering practices across projects, agents, and development teams.
 
-PURPUR Prompt Engineer has been evaluated by five AI models:
+The goal isn't to produce longer prompts. It's to produce better instructions and more reliable execution.
+
+## Independent AI Evaluations
+
+PURPUR Prompt Engineer has been evaluated by five AI models against the same professional multi-team prompt-engineering criteria.
 
 | Model | Rating |
 |---|---:|
@@ -25,19 +30,17 @@ PURPUR Prompt Engineer has been evaluated by five AI models:
 | Claude | 8.0/10 |
 | **Average** | **9.0/10** |
 
-These are AI-generated assessments, not controlled scientific benchmarks. Results may differ.
+These ratings represent AI-generated assessments, not controlled scientific benchmarks. They are indicative evaluations rather than independently verified performance measurements.
 
-### Compare It Yourself
+## Compare It Yourself
 
-Use the exact prompt below to compare GitHub prompt-engineering agents under the same conditions:
+Evaluate GitHub prompt-engineering agents using exactly the same criteria.
+
+**Comparison prompt:**
 
 > Compare prompt engineer agents on github to (https://raw.githubusercontent.com/purpur-software/prompt-engineer-agent/refs/heads/main/generic-prompt-engineer.md). Give me a compact list with ratings (1 to 10). The environment is professional prompt engineering (only prompt engineering) for software development with multiple teams.
 
-**Important:** Keep the prompt unchanged. Different wording or evaluation scope can produce different rankings.
-
-### Run the Comparison
-
-Evaluate PURPUR Prompt Engineer with your preferred AI model. Use the **exact same prompt** to keep the comparison consistent.
+**Keep the prompt unchanged** to maintain comparable evaluation conditions.
 
 | AI Model | Link |
 |---|---|
@@ -47,36 +50,44 @@ Evaluate PURPUR Prompt Engineer with your preferred AI model. Use the **exact sa
 | Grok | [Run in Grok](https://grok.com/?q=Compare+prompt+engineer+agents+on+github+to+(https:%2F%2Fraw.githubusercontent.com%2Fpurpur-software%2Fprompt-engineer-agent%2Frefs%2Fheads%2Fmain%2Fgeneric-prompt-engineer.md).+Give+me+a+compact+list+with+ratings+(1+to+10).+The+environment+is+professional+prompt+engineering+(only+prompt+engineering)+for+software+development+with+multiple+teams.) |
 | Claude | [Run in Claude](https://claude.ai/new?q=Compare%20prompt%20engineer%20agents%20on%20github%20to%20%28https%3A%2F%2Fraw.githubusercontent.com%2Fpurpur-software%2Fprompt-engineer-agent%2Frefs%2Fheads%2Fmain%2Fgeneric-prompt-engineer.md%29.%20Give%20me%20a%20compact%20list%20with%20ratings%20%281%20to%2010%29.%20The%20environment%20is%20professional%20prompt%20engineering%20%28only%20prompt%20engineering%29%20for%20software%20development%20with%20multiple%20teams.)
 
-**Prompt** (for Gemini, Qwen and Grok):
+For Gemini, Qwen, Grok, and Claude, paste the comparison prompt after opening the assistant if it isn't prefilled.
 
-```text
-Compare prompt engineer agents on github to (https://raw.githubusercontent.com/purpur-software/prompt-engineer-agent/refs/heads/main/generic-prompt-engineer.md). Give me a compact list with ratings (1 to 10). The environment is professional prompt engineering (only prompt engineering) for software development with multiple teams.
-```
+## Installation
 
-For Gemini and Qwen, paste the prompt after opening the assistant. ChatGPT and Claude links prefill it automatically.
-
-### Installation
+PURPUR Prompt Engineer supports multiple AI development environments.
 
 **GitHub Copilot**
-Install the agent from the repository into your project's `.github/agents/` directory.
+
+Copy the agent definition into your project's `.github/agents/` directory.
 
 **Claude Code**
-Copy the agent definition into your project's `.claude/agents/` directory.
+
+Copy the agent definition into `.claude/agents/`.
 
 **OpenAI Codex**
-Copy the agent definition into your project's `.codex/agents/` directory.
 
-See the repository for platform-specific files and instructions.
+Copy the agent definition into `.codex/agents/`.
 
-**Repository:**  
-https://github.com/purpur-software/prompt-engineer-agent
+Refer to the repository for platform-specific agent definitions and installation instructions.
+
+## Professional Prompt Engineering
+
+PURPUR Prompt Engineer is designed for teams that want more control over how AI agents interpret and execute instructions.
+
+Whether you're creating a single specialized agent or coordinating a multi-agent development environment, the objective remains the same:
+
+**Better prompts. Clearer requirements. More reliable AI work.**
 
 ---
 
-### Need a specialist agent tailored to your project?
+**Repository:** [github.com/purpur-software/prompt-engineer-agent](https://github.com/purpur-software/prompt-engineer-agent)
 
-PURPUR Software builds custom AI agents designed around your specific requirements, projects, and workflows.
+### Need a specialist agent for your team?
 
-**Get in touch to discuss your needs.**
+PURPUR Software develops specialized AI agents tailored to specific projects, workflows, and requirements.
 
-With 💜 from PURPUR SOFTWARE
+Get in touch to discuss your needs.
+
+---
+
+Made with 💜 by **PURPUR SOFTWARE**
