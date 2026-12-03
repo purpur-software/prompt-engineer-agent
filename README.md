@@ -1,5 +1,8 @@
 # PURPUR Prompt Engineer
 
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+![Status: Stable](https://img.shields.io/badge/Status-Stable-green)
+
 **Professional prompt engineering for reliable AI agent workflows.**
 
 PURPUR Prompt Engineer is a specialized agent for creating, evaluating, auditing, and optimizing prompts and agent definitions. It is designed for professional software development environments where quality, consistency, and traceability matter.
