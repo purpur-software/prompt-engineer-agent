@@ -7,15 +7,15 @@
 
 PURPUR Prompt Engineer is a specialized agent for creating, evaluating, auditing, and optimizing prompts and agent definitions. It is designed for professional software development environments where quality, consistency, and traceability matter.
 
-## The Problem PURPUR Solves
+## The Problem PURPUR Prompt Engineer Solves
 
 We've all been there: you ask an AI coding agent to "build a simple Todo app," and it produces something that technically works but overlooks validation, edge cases, accessibility, testing, and maintainability.
 
 Getting reliable results requires much more detailed instructions. You could write a comprehensive specification yourself every time — but that's exactly the work you want AI to help you with.
 
-**That's why PURPUR exists.**
+**That's why PURPUR Prompt Engineer exists.**
 
-PURPUR transforms high-level intent into structured, actionable, and model-aware prompts that give AI agents clearer requirements, explicit constraints, and verifiable acceptance criteria.
+PURPUR Prompt Engineer transforms high-level intent into structured, actionable, and model-aware prompts that give AI agents clearer requirements, explicit constraints, and verifiable acceptance criteria.
 
 **Spend less time writing instructions. Spend more time building software.**
 
