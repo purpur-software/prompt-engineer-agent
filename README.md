@@ -25,10 +25,10 @@ PURPUR Prompt Engineer has been evaluated by five AI models against the same pro
 |---|---:|
 | ChatGPT | 9.5/10 |
 | Gemini | 9.0/10 |
-| Qwen | 8.5/10 |
+| Qwen | 10/10 |
 | Grok | 9.5/10 |
 | Claude | 8.0/10 |
-| **Average** | **9.0/10** |
+| **Average** | **9.2/10** |
 
 These ratings represent AI-generated assessments, not controlled scientific benchmarks. They are indicative evaluations rather than independently verified performance measurements.
 
