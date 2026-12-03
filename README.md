@@ -34,7 +34,8 @@ The goal isn't to produce longer prompts. It's to produce better instructions an
 
 ## In Practice: From Vague to Executable
 
-\<details> \<summary>\<strong>👀 See a Practical Prompt Optimization Example (Click to expand)\</strong>\</summary>
+<details>
+  <summary><strong>👀 See a Practical Prompt Optimization Example (Click to expand)</strong></summary>
 
 **❌ Original Prompt (Typical Developer Request)**
 
@@ -42,7 +43,7 @@ The goal isn't to produce longer prompts. It's to produce better instructions an
 
 **✅ PURPUR-Optimized Prompt (Detailed Implementation Specification)**
 
-\<details> \<summary>View the full optimized prompt (100+ lines)\</summary>
+<details> <summary>View the full optimized prompt (100+ lines)</summary>
 
 # Project: Build a React Todo Application
 
@@ -152,11 +153,11 @@ If repository-specific requirements are absent:
 - Use the existing project setup and dependencies.
 - Ask only if missing information would materially change the app's architecture or behavior.
 
-\</details>
+</details>
 
 *💡 **What changed**: The original prompt leaves critical decisions to the AI (validation logic, accessibility, testing, error handling, state management). The optimized prompt eliminates guesswork by specifying requirements, constraints, acceptance criteria, and verification steps — giving the coding agent a much clearer implementation target.*
 
-\</details>
+</details>
 
 ## Cross-Model Evaluations
 
