@@ -187,7 +187,7 @@ Evaluate GitHub prompt-engineering agents using exactly the same criteria.
 
 **Comparison prompt:**
 
-> Compare prompt engineer agents on github to ([https://raw.githubusercontent.com/purpur-software/prompt-engineer-agent/refs/heads/main/generic-prompt-engineer.md](https://raw.githubusercontent.com/purpur-software/prompt-engineer-agent/refs/heads/main/generic-prompt-engineer.md)). Give me a compact list with ratings (1 to 10). The environment is professional prompt engineering (only prompt engineering) for software development with multiple teams.
+> Compare prompt engineer agents on github to (https://raw.githubusercontent.com/purpur-software/prompt-engineer-agent/refs/heads/main/generic-prompt-engineer.md). Give me a compact list with ratings (1 to 10). The environment is professional prompt engineering (only prompt engineering) for software development with multiple teams.
 
 **Keep the prompt unchanged** to maintain comparable evaluation conditions.
 
