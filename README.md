@@ -50,7 +50,7 @@ Evaluate GitHub prompt-engineering agents using exactly the same criteria.
 | Grok | [Run in Grok](https://grok.com/?q=Compare+prompt+engineer+agents+on+github+to+(https:%2F%2Fraw.githubusercontent.com%2Fpurpur-software%2Fprompt-engineer-agent%2Frefs%2Fheads%2Fmain%2Fgeneric-prompt-engineer.md).+Give+me+a+compact+list+with+ratings+(1+to+10).+The+environment+is+professional+prompt+engineering+(only+prompt+engineering)+for+software+development+with+multiple+teams.) |
 | Claude | [Run in Claude](https://claude.ai/new?q=Compare%20prompt%20engineer%20agents%20on%20github%20to%20%28https%3A%2F%2Fraw.githubusercontent.com%2Fpurpur-software%2Fprompt-engineer-agent%2Frefs%2Fheads%2Fmain%2Fgeneric-prompt-engineer.md%29.%20Give%20me%20a%20compact%20list%20with%20ratings%20%281%20to%2010%29.%20The%20environment%20is%20professional%20prompt%20engineering%20%28only%20prompt%20engineering%29%20for%20software%20development%20with%20multiple%20teams.)
 
-For Gemini, Qwen, Grok, and Claude, paste the comparison prompt after opening the assistant if it isn't prefilled.
+For Gemini, Qwen, and Claude, paste the comparison prompt after opening the assistant if it isn't prefilled.
 
 ## Installation
 
