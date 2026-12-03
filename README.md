@@ -53,7 +53,7 @@ Evaluate PURPUR Prompt Engineer with your preferred AI model. Use the **exact sa
 Compare prompt engineer agents on github to (https://raw.githubusercontent.com/purpur-software/prompt-engineer-agent/refs/heads/main/generic-prompt-engineer.md). Give me a compact list with ratings (1 to 10). The environment is professional prompt engineering (only prompt engineering) for software development with multiple teams.
 ```
 
-For Gemini, Qwen and Grok, paste the prompt after opening the assistant. ChatGPT and Claude links prefill it automatically.
+For Gemini and Qwen, paste the prompt after opening the assistant. ChatGPT and Claude links prefill it automatically.
 
 ### Installation
 
