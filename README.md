@@ -17,20 +17,22 @@ Most prompt-engineering assistants focus on improving wording. PURPUR focuses on
 
 The goal isn't to produce longer prompts. It's to produce better instructions and more reliable execution.
 
-## Independent AI Evaluations
+## Cross-Model Evaluations
 
 PURPUR Prompt Engineer has been evaluated by five AI models against the same professional multi-team prompt-engineering criteria.
 
-| Model | Rating |
-|---|---:|
-| ChatGPT | 9.5/10 |
-| Gemini | 9.0/10 |
-| Qwen | 10/10 |
-| Grok | 9.5/10 |
-| Claude | 8.0/10 |
-| **Average** | **9.2/10** |
+| Model | Rating | Links |
+|---|---:|---|
+| ChatGPT | 9.5/10 | [Run in ChatGPT](https://chatgpt.com/?q=Compare%20prompt%20engineer%20agents%20on%20github%20to%20%28https%3A%2F%2Fraw.githubusercontent.com%2Fpurpur-software%2Fprompt-engineer-agent%2Frefs%2Fheads%2Fmain%2Fgeneric-prompt-engineer.md%29.%20Give%20me%20a%20compact%20list%20with%20ratings%20%281%20to%2010%29.%20The%20environment%20is%20professional%20prompt%20engineering%20%28only%20prompt%20engineering%29%20for%20software%20development%20with%20multiple%20teams.) |
+| Gemini | 9.0/10 | [Open Gemini](https://gemini.google.com/app) |
+| Qwen | 10/10 | [Open Qwen](https://chat.qwen.ai/) |
+| Grok | 9.5/10 | [Run in Grok](https://grok.com/?q=Compare+prompt+engineer+agents+on+github+to+(https:%2F%2Fraw.githubusercontent.com%2Fpurpur-software%2Fprompt-engineer-agent%2Frefs%2Fheads%2Fmain%2Fgeneric-prompt-engineer.md).+Give+me+a+compact+list+with+ratings+(1+to+10).+The+environment+is+professional+prompt+engineering+(only+prompt+engineering)+for+software+development+with+multiple+teams.) |
+| Claude | 8.0/10 | [Run in Claude](https://claude.ai/new?q=Compare%20prompt%20engineer%20agents%20on%20github%20to%20%28https%3A%2F%2Fraw.githubusercontent.com%2Fpurpur-software%2Fprompt-engineer-agent%2Frefs%2Fheads%2Fmain%2Fgeneric-prompt-engineer.md%29.%20Give%20me%20a%20compact%20list%20with%20ratings%20%281%20to%2010%29.%20The%20environment%20is%20professional%20prompt%20engineering%20%28only%20prompt%20engineering%29%20for%20software%20development%20with%20multiple%20teams.) |
+| **Mean rating** | **9.2/10** | |
 
 These ratings represent AI-generated assessments, not controlled scientific benchmarks. They are indicative evaluations rather than independently verified performance measurements.
+
+Evaluation snapshot: December 2026
 
 ## Compare It Yourself
 
@@ -41,16 +43,6 @@ Evaluate GitHub prompt-engineering agents using exactly the same criteria.
 > Compare prompt engineer agents on github to (https://raw.githubusercontent.com/purpur-software/prompt-engineer-agent/refs/heads/main/generic-prompt-engineer.md). Give me a compact list with ratings (1 to 10). The environment is professional prompt engineering (only prompt engineering) for software development with multiple teams.
 
 **Keep the prompt unchanged** to maintain comparable evaluation conditions.
-
-| AI Model | Link |
-|---|---|
-| ChatGPT | [Run in ChatGPT](https://chatgpt.com/?q=Compare%20prompt%20engineer%20agents%20on%20github%20to%20%28https%3A%2F%2Fraw.githubusercontent.com%2Fpurpur-software%2Fprompt-engineer-agent%2Frefs%2Fheads%2Fmain%2Fgeneric-prompt-engineer.md%29.%20Give%20me%20a%20compact%20list%20with%20ratings%20%281%20to%2010%29.%20The%20environment%20is%20professional%20prompt%20engineering%20%28only%20prompt%20engineering%29%20for%20software%20development%20with%20multiple%20teams.) |
-| Gemini | [Open Gemini](https://gemini.google.com/app) |
-| Qwen | [Open Qwen](https://chat.qwen.ai/) |
-| Grok | [Run in Grok](https://grok.com/?q=Compare+prompt+engineer+agents+on+github+to+(https:%2F%2Fraw.githubusercontent.com%2Fpurpur-software%2Fprompt-engineer-agent%2Frefs%2Fheads%2Fmain%2Fgeneric-prompt-engineer.md).+Give+me+a+compact+list+with+ratings+(1+to+10).+The+environment+is+professional+prompt+engineering+(only+prompt+engineering)+for+software+development+with+multiple+teams.) |
-| Claude | [Run in Claude](https://claude.ai/new?q=Compare%20prompt%20engineer%20agents%20on%20github%20to%20%28https%3A%2F%2Fraw.githubusercontent.com%2Fpurpur-software%2Fprompt-engineer-agent%2Frefs%2Fheads%2Fmain%2Fgeneric-prompt-engineer.md%29.%20Give%20me%20a%20compact%20list%20with%20ratings%20%281%20to%2010%29.%20The%20environment%20is%20professional%20prompt%20engineering%20%28only%20prompt%20engineering%29%20for%20software%20development%20with%20multiple%20teams.)
-
-For Gemini, Qwen, and Claude, paste the comparison prompt after opening the assistant if it isn't prefilled.
 
 ## Installation
 
