@@ -20,6 +20,136 @@ Most prompt-engineering assistants focus on improving wording. PURPUR focuses on
 
 The goal isn't to produce longer prompts. It's to produce better instructions and more reliable execution.
 
+## In Practice: From Vague to Executable
+
+<details>
+<summary><strong>👀 See a Real Prompt Optimization (Click to expand)</strong></summary>
+<br>
+
+**❌ Original Prompt (Typical Developer Request)**
+
+> "Build me a todo app in React. It should let me add tasks, mark them complete, and delete them. Make it look nice and save the tasks so they don't disappear when I refresh."
+
+**✅ PURPUR-Optimized Prompt (Production-Ready Specification)**
+
+<details>
+<summary>View the full optimized prompt (100+ lines)</summary>
+
+# Project: Build a React Todo Application
+
+Create a complete, responsive Todo application using React and TypeScript.
+
+## Objective
+
+Implement a clean, maintainable app that lets a single user create, complete, and remove tasks. The app should work entirely on the client and provide clear feedback for every supported interaction.
+
+## Required Features
+
+- Add a task from a text input.
+- Prevent empty or whitespace-only task names.
+- Display a visible validation message when submission is empty.
+- Mark each task as complete or incomplete.
+- Delete individual tasks.
+- Display the number of remaining incomplete tasks.
+- Preserve task state while the app is running.
+- Persist tasks in local storage so they survive a page reload.
+
+## Todo Data
+
+Represent each task with:
+
+- A stable unique ID.
+- A text value.
+- A completion state.
+- A creation timestamp.
+
+Trim task text before saving it. Reject tasks that contain only whitespace.
+
+## Responsive UI
+
+- Use a modern, uncluttered visual style.
+- Keep the app usable from 320 px mobile width through desktop widths.
+- Use semantic HTML for the page structure, form, list, and controls.
+- Provide visible focus states and keyboard-operable controls.
+- Give icon-only buttons accessible labels.
+- Communicate completion visually and through semantic state, not by color alone.
+- Prevent layout overflow and make touch targets comfortably usable on mobile.
+
+## Engineering Requirements
+
+- Use reusable, strongly typed React components.
+- Follow the conventions already present in the repository.
+- Use no external state-management library.
+- Use stable keys for list rendering.
+- Generate unique task IDs with a supported browser API or an established library.
+- Prevent duplicate submissions caused by rapid repeated interaction.
+- Keep state updates immutable.
+- Handle unavailable or malformed local-storage data safely.
+- Do not add unnecessary dependencies.
+
+## Error and Empty States
+
+- Show a clear empty state when no tasks exist.
+- Show validation feedback for empty submissions.
+- Handle local-storage read and write failures without crashing.
+- Do not expose technical details or raw error objects to users.
+
+## Testing
+
+Add automated tests covering:
+
+- Adding a task.
+- Rejecting empty or whitespace-only tasks.
+- Marking a task complete and incomplete.
+- Deleting a task.
+- Updating the remaining-task count.
+- Rendering the empty state.
+- Keyboard and accessible form behavior where supported.
+- Persistence and recovery of malformed local-storage data, if persistence is implemented.
+
+Use the existing test infrastructure. If none exists, select a minimal React testing stack and document how to run it.
+
+## Quality and Acceptance Criteria
+
+The implementation is complete only when:
+
+- Every required interaction works end to end.
+- Empty submissions are rejected.
+- Completion and deletion state updates are correct.
+- Task actions are usable by keyboard and expose accessible labels.
+- The layout is usable at 320 px and standard desktop widths.
+- Relevant automated tests pass.
+- The production build succeeds.
+- No unrelated functional changes are introduced.
+
+Before completion, report:
+
+- Files changed.
+- Task-state and persistence behavior.
+- Test command and exact result.
+- Build command and exact result.
+- Any checks that could not be run and why.
+- Remaining limitations or assumptions.
+
+Do not claim a check passed unless it was executed successfully or verified by concrete evidence.
+
+## Assumptions
+
+If repository-specific requirements are absent:
+
+- Use React with TypeScript.
+- Keep state local to the app.
+- Use local storage for persistence.
+- Use the existing project setup and dependencies.
+- Ask only if missing information would materially change the app's architecture or behavior.
+
+</details>
+
+
+*💡 **What changed**: The weak prompt leaves critical decisions to the AI (validation logic, accessibility, testing, error handling, state management). The optimized prompt eliminates guesswork by specifying exact requirements, constraints, acceptance criteria, and verification steps—ensuring the agent delivers production-ready code on the first attempt.*
+
+</details>
+
 ## Cross-Model Evaluations
 
 PURPUR Prompt Engineer has been evaluated by five AI models against the same professional multi-team prompt-engineering criteria.
