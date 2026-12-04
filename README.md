@@ -81,7 +81,7 @@ The following is an actual example of the kind of implementation specification p
 
 <summary><strong>View the full optimized prompt (100+ lines)</strong></summary>
 
-> The following output was generated unedited by [NVIDIA Nemotron 3 Ultra] employing the PURPUR agent definition.︊
+> The following output was generated unedited by [NVIDIA Nemotron 3 Ultra] using the PURPUR agent definition.
 
 ```markdown
 # Project: Build a React Todo Application
