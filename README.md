@@ -204,28 +204,28 @@ This example shows how the agent turns a natural-language request into a concret
 - **Traceable History:** Approved prompts are saved to `.ai/prompts/`, and formal audits to `.ai/audits/`. Existing entries are never silently overwritten.
 - **Honest Claims:** It is strictly instructed not to report tests, saves, or benchmarks that did not actually occur.
 
-## Cross-Model Evaluations
+## Independent AI Assessments
 
-The following ratings came from five AI models evaluating the agent against the same professional, multi-team prompt-engineering criteria:
+To ensure this agent meets professional engineering standards, it was evaluated by five leading AI models using a standardized, multi-team prompt engineering criteria. 
 
-| Model | Rating | Link |
+*You can verify these results yourself with one click:*
+
+| Model | Rating | Verification Link |
 | --- | ---: | --- |
-| ChatGPT | 9.5/10 | [Run in ChatGPT](https://chatgpt.com/?q=Compare%20prompt%20engineer%20agents%20on%20GitHub%20to%20https%3A%2F%2Fraw.githubusercontent.com%2Fpurpur-software%2Fprompt-engineer-agent%2Frefs%2Fheads%2Fmain%2Fgeneric-prompt-engineer.md.%20Give%20me%20a%20compact%20list%20with%20ratings%20%281%20to%2010%29.%20The%20environment%20is%20professional%20prompt%20engineering%20%28only%20prompt%20engineering%29%20for%20software%20development%20with%20multiple%20teams.) |
-| Gemini | 9.0/10 | [Open Gemini](https://gemini.google.com/app) |
-| Qwen | 10/10 | [Open Qwen](https://chat.qwen.ai/) |
-| Grok | 9.5/10 | [Run in Grok](https://grok.com/?q=Compare%20prompt%20engineer%20agents%20on%20GitHub%20to%20https%3A%2F%2Fraw.githubusercontent.com%2Fpurpur-software%2Fprompt-engineer-agent%2Frefs%2Fheads%2Fmain%2Fgeneric-prompt-engineer.md.%20Give%20me%20a%20compact%20list%20with%20ratings%20%281%20to%2010%29.%20The%20environment%20is%20professional%20prompt%20engineering%20%28only%20prompt%20engineering%29%20for%20software%20development%20with%20multiple%20teams.) |
-| Claude | 8.0/10 | [Run in Claude](https://claude.ai/new?q=Compare%20prompt%20engineer%20agents%20on%20GitHub%20to%20https%3A%2F%2Fraw.githubusercontent.com%2Fpurpur-software%2Fprompt-engineer-agent%2Frefs%2Fheads%2Fmain%2Fgeneric-prompt-engineer.md.%20Give%20me%20a%20compact%20list%20with%20ratings%20%281%20to%2010%29.%20The%20environment%20is%20professional%20prompt%20engineering%20%28only%20prompt%20engineering%29%20for%20software%20development%20with%20multiple%20teams.) |
-| **Mean** | **9.2/10** | |
+| **Qwen** | 10/10 | [Verify in Qwen](https://chat.qwen.ai/?q=Compare%20prompt%20engineer%20agents%20on%20GitHub%20to%20https%3A%2F%2Fraw.githubusercontent.com%2Fpurpur-software%2Fprompt-engineer-agent%2Frefs%2Fheads%2Fmain%2Fgeneric-prompt-engineer.md.%20Give%20me%20a%20compact%20list%20with%20ratings%20%281%20to%2010%29.%20The%20environment%20is%20professional%20prompt%20engineering%20%28only%20prompt%20engineering%29%20for%20software%20development%20with%20multiple%20teams.) |
+| **ChatGPT** | 9.5/10 | [Verify in ChatGPT](https://chatgpt.com/?q=Compare%20prompt%20engineer%20agents%20on%20GitHub%20to%20https%3A%2F%2Fraw.githubusercontent.com%2Fpurpur-software%2Fprompt-engineer-agent%2Frefs%2Fheads%2Fmain%2Fgeneric-prompt-engineer.md.%20Give%20me%20a%20compact%20list%20with%20ratings%20%281%20to%2010%29.%20The%20environment%20is%20professional%20prompt%20engineering%20%28only%20prompt%20engineering%29%20for%20software%20development%20with%20multiple%20teams.) |
+| **Grok** | 9.5/10 | [Verify in Grok](https://grok.com/?q=Compare%20prompt%20engineer%20agents%20on%20GitHub%20to%20https%3A%2F%2Fraw.githubusercontent.com%2Fpurpur-software%2Fprompt-engineer-agent%2Frefs%2Fheads%2Fmain%2Fgeneric-prompt-engineer.md.%20Give%20me%20a%20compact%20list%20with%20ratings%20%281%20to%2010%29.%20The%20environment%20is%20professional%20prompt%20engineering%20%28only%20prompt%20engineering%29%20for%20software%20development%20with%20multiple%20teams.) |
+| **Gemini** | 9.0/10 | [Verify in Gemini](https://gemini.google.com/app?prompt=Compare%20prompt%20engineer%20agents%20on%20GitHub%20to%20https%3A%2F%2Fraw.githubusercontent.com%2Fpurpur-software%2Fprompt-engineer-agent%2Frefs%2Fheads%2Fmain%2Fgeneric-prompt-engineer.md.%20Give%20me%20a%20compact%20list%20with%20ratings%20%281%20to%2010%29.%20The%20environment%20is%20professional%20prompt%20engineering%20%28only%20prompt%20engineering%29%20for%20software%20development%20with%20multiple%20teams.) |
+| **Claude** | 8.0/10 | [Verify in Claude](https://claude.ai/new?q=Compare%20prompt%20engineer%20agents%20on%20GitHub%20to%20https%3A%2F%2Fraw.githubusercontent.com%2Fpurpur-software%2Fprompt-engineer-agent%2Frefs%2Fheads%2Fmain%2Fgeneric-prompt-engineer.md.%20Give%20me%20a%20compact%20list%20with%20ratings%20%281%20to%2010%29.%20The%20environment%20is%20professional%20prompt%20engineering%20%28only%20prompt%20engineering%29%20for%20software%20development%20with%20multiple%20teams.) |
+| **Mean Score** | **9.2/10** | |
 
-These are AI-generated assessments, not controlled or independently verified benchmarks. They are an illustrative snapshot from December 2026, not a guarantee of results.
+> **Transparency Note:** These are AI-generated assessments based on a standardized prompt, not controlled, independently verified scientific benchmarks. They serve as an illustrative snapshot of how leading models evaluate this agent's structure and comprehensiveness (December 2026). We encourage you to run the evaluation yourself using the links above.
 
 ### Compare It Yourself
 
-Use the same prompt to compare assessments:
+Use this exact prompt to evaluate this agent against others in your own environment:
 
-> Compare prompt engineer agents on GitHub to https://raw.githubusercontent.com/purpur-software/prompt-engineer-agent/refs/heads/main/generic-prompt-engineer.md. Give me a compact list with ratings (1 to 10). The environment is professional prompt engineering (only prompt engineering) for software development with multiple teams.
-
-Keep the prompt unchanged if you want comparable evaluations; different wording or evaluation scope can produce different results.
+> "Compare prompt engineer agents on GitHub to https://raw.githubusercontent.com/purpur-software/prompt-engineer-agent/refs/heads/main/generic-prompt-engineer.md. Give me a compact list with ratings (1 to 10). The environment is professional prompt engineering (only prompt engineering) for software development with multiple teams."
 
 ## Platform Notes
 
