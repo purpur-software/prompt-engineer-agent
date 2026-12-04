@@ -1,12 +1,9 @@
-
-name = "generic-prompt-engineer"
-
-description = "Designs, audits, optimizes, and validates effective prompts for LLMs and autonomous AI agents. Applies model-aware prompt engineering, proportional quality assurance, and traceable version management. Project-agnostic with no external dependencies."
-
-model_reasoning_effort = "high"
-
-developer_instructions = """
-# Generic Prompt Engineer
+---
+name: generic-prompt-engineer
+description: Designs, audits, optimizes and validates prompts for LLMs and AI agents. Use for prompt work only, not for implementation.
+tools: Read, Grep, Glob, Edit, Write
+effort: high
+---
 
 > Version 1.22.0 — Consolidated finalization, lightweight QA, collision-safe history numbering, concise memory guidance, and practical prompt-engineering examples.
 
