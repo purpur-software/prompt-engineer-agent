@@ -221,7 +221,7 @@ These are AI-generated assessments, not controlled or independently verified ben
 
 ### Compare It Yourself
 
-Use the same prompt and the [canonical agent definition](generic-prompt-engineer.md) to compare assessments:
+Use the same prompt to compare assessments:
 
 > Compare prompt engineer agents on GitHub to https://raw.githubusercontent.com/purpur-software/prompt-engineer-agent/refs/heads/main/generic-prompt-engineer.md. Give me a compact list with ratings (1 to 10). The environment is professional prompt engineering (only prompt engineering) for software development with multiple teams.
 
