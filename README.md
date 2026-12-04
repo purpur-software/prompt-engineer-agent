@@ -221,11 +221,25 @@ Whether you're creating a single specialized agent or coordinating a multi-agent
 
 **Repository:** [github.com/purpur-software/prompt-engineer-agent](https://github.com/purpur-software/prompt-engineer-agent)
 
-### Need a specialist agent for your team?
+### 🏢 Need a Custom Agent for Your Team?
 
-PURPUR Software develops specialized AI agents tailored to specific projects, workflows, and requirements.
+The generic PURPUR Prompt Engineer provides a powerful foundation. But every engineering team has its own technology stack, conventions, quality standards, and security requirements.
 
-Get in touch to discuss your needs.
+With 25+ years of experience in software development and engineering leadership, I understand what makes development workflows succeed — and where they break down.
+
+I specialize in adapting the PURPUR Prompt Engineer into a **custom AI agent tailored to your organization's engineering environment.**
+
+**What you get:**
+- A production-ready agent definition for GitHub Copilot, Claude Code, or OpenAI Codex.
+- Integration of your technology stack, internal libraries, and engineering conventions.
+- Alignment with your security requirements, compliance policies, and code review standards.
+- Practical guidance for rollout and developer adoption.
+
+**Make AI agents work the way your engineering team works.**
+
+**Get in touch to discuss your requirements:**
+
+[jan.lengowski@proton.me](mailto:jan.lengowski@proton.me)
 
 ---
 
