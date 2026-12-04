@@ -209,7 +209,7 @@ I help engineering teams adapt the PURPUR Prompt Engineer to their technology st
 **Make AI agents work the way your engineering team works.**
 
 **Get in touch to discuss your requirements:**  
-Reach out via [purpur.software](https://purpur.software) or email **jan.lengowski [at] proton [dot] me**.
+Reach out via email **jan.lengowski [at] proton [dot] me**.
 
 ---
 
