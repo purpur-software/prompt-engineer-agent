@@ -1,55 +1,66 @@
 # PURPUR Prompt Engineer
 
-![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
-![Status: Stable](https://img.shields.io/badge/Status-Stable-green)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Status: Stable](https://img.shields.io/badge/Status-Stable-green)](https://github.com/purpur-software/prompt-engineer-agent)
 
 **Professional prompt engineering for reliable AI agent workflows.**
 
 PURPUR Prompt Engineer is a specialized agent for creating, evaluating, auditing, and optimizing prompts and agent definitions. It is designed for professional software development environments where quality, consistency, and traceability matter.
 
-## The Problem PURPUR Prompt Engineer Solves
+## Quick Start
 
-We've all been there: you ask an AI coding agent to "build a simple Todo app," and it produces something that technically works but overlooks validation, edge cases, accessibility, testing, and maintainability.
+Run one of these in your project's root folder (macOS, Linux, or Git Bash). It creates the directory and downloads the agent definition.
 
-Getting reliable results requires much more detailed instructions. You could write a comprehensive specification yourself every time — but that's exactly the work you want AI to help you with.
+```bash
+BASE=https://raw.githubusercontent.com/purpur-software/prompt-engineer-agent/main
 
-**That's why PURPUR Prompt Engineer exists.**
+# Claude Code
+mkdir -p .claude/agents && curl -fsSL $BASE/.claude/agents/generic-prompt-engineer.md -o .claude/agents/generic-prompt-engineer.md
 
-PURPUR Prompt Engineer transforms high-level intent into structured, actionable, and model-aware prompts that give AI agents clearer requirements, explicit constraints, and verifiable acceptance criteria.
+# OpenAI Codex
+mkdir -p .codex/agents && curl -fsSL $BASE/.codex/agents/generic-prompt-engineer.toml -o .codex/agents/generic-prompt-engineer.toml
 
-**Spend less time writing instructions. Spend more time building software.**
+# GitHub Copilot (VS Code)
+mkdir -p .github/agents && curl -fsSL $BASE/.github/agents/generic-prompt-engineer.agent.md -o .github/agents/generic-prompt-engineer.agent.md
+```
 
-## Why PURPUR Prompt Engineer?
+*(On Windows without Git Bash, manually download the file and place it in the corresponding directory.)*
 
-Most prompt-engineering assistants focus on improving wording. PURPUR focuses on improving the quality of instructions that AI agents actually execute.
+Then, invoke it in your AI chat:
 
-- **Dedicated focus** — Exclusively prompt engineering. No code implementation, feature development, or workflow execution.
-- **Critical by design** — Challenges assumptions, identifies weaknesses, and distinguishes genuine problems from unnecessary improvements.
-- **Systematic AUDIT** — Evaluates prompt quality, execution feasibility, and verification reliability using structured criteria.
-- **Model-aware** — Considers the capabilities and limitations of different AI models.
-- **Traceable revisions** — Supports versioned prompts, documented decisions, audit results, and revision history.
-- **Team-ready** — Promotes consistent prompt engineering practices across projects, agents, and development teams.
+- **Claude Code**: "Use the generic-prompt-engineer agent to audit `prompts/review.md`."
+- **OpenAI Codex**: "Spawn the generic-prompt-engineer agent to optimize this prompt."
+- **VS Code**: Select **Generic Prompt Engineer** in the Copilot Chat agent picker.
 
-The goal isn't to produce longer prompts. It's to produce better instructions and more reliable execution.
+## What It Does
+
+| Mode | Use it to | Try asking |
+| --- | --- | --- |
+| **CREATE** | Build a new prompt from a high-level idea | "Create a prompt for adding CSV export to our reports page." |
+| **AUDIT** | Rate a prompt on multiple dimensions with findings by severity | "Audit this prompt for edge cases and model-agnostic execution." |
+| **OPTIMIZE** | Improve a prompt while strictly preserving its original intent | "Optimize this prompt without changing its core behavior." |
+| **BENCHMARK** | Design test scenarios to validate prompt reliability | "Design a benchmark protocol for this prompt." |
+| **QUALITY CHECK** | Run a structured pre-finalization check | "Quality check this draft before I commit it." |
 
 ## In Practice: From Vague to Executable
 
 <details>
 
-  <summary>
-    <strong>👀 See a Practical Prompt Optimization Example (Click to expand)</strong>
-  </summary>
+<summary><strong>👀 See a Practical Prompt Optimization Example (Click to expand)</strong></summary>
 
-**❌ Original Prompt (Typical Developer Request)**
+The following is an actual example of the kind of implementation specification produced by PURPUR Prompt Engineer, starting from a short request:
+
+**Original request:**
 
 > "Build me a todo app in React. It should let me add tasks, mark them complete, and delete them. Make it look nice and save the tasks so they don't disappear when I refresh."
 
-**✅ PURPUR-Optimized Prompt (Detailed Implementation Specification)**
+**PURPUR Prompt Engineer output:**
 
 <details>
 
-  <summary>View the full optimized prompt (100+ lines)</summary>
+<summary><strong>View the full optimized prompt (100+ lines)</strong></summary>
 
+```markdown
 # Project: Build a React Todo Application
 
 Create a complete, responsive Todo application using React and TypeScript.
@@ -157,79 +168,39 @@ If repository-specific requirements are absent:
 - Use local storage for persistence.
 - Use the existing project setup and dependencies.
 - Ask only if missing information would materially change the app's architecture or behavior.
+```
 
 </details>
 
-*💡 **What changed**: The original prompt leaves critical decisions to the AI (validation logic, accessibility, testing, error handling, state management). The optimized prompt eliminates guesswork by specifying requirements, constraints, acceptance criteria, and verification steps — giving the coding agent a much clearer implementation target.*
+This example shows how the agent turns a natural-language request into a concrete, implementation-ready specification: requirements, data behavior, accessibility, engineering constraints, error handling, tests, acceptance criteria, and explicit assumptions are all made visible. The output is a prompt for the coding agent—not a claim that the resulting application has already been implemented or verified.
 
 </details>
 
-## Cross-Model Evaluations
+## How It Works
 
-PURPUR Prompt Engineer has been evaluated by five AI models against the same professional multi-team prompt-engineering criteria.
+- **Scope:** Prompt engineering only. No code implementation, delegation, or workflow execution.
+- **Approval First:** It asks before finalizing and saving, unless explicitly instructed otherwise.
+- **Traceable History:** Approved prompts are saved to `.ai/prompts/`, and formal audits to `.ai/audits/`. Existing entries are never silently overwritten.
+- **Honest Claims:** It is strictly instructed not to report tests, saves, or benchmarks that did not actually occur.
 
-| Model           |     Rating | Links                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-| --------------- | ---------: | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| ChatGPT         |     9.5/10 | [Run in ChatGPT](https://chatgpt.com/?q=Compare%20prompt%20engineer%20agents%20on%20github%20to%20%28https%3A%2F%2Fraw.githubusercontent.com%2Fpurpur-software%2Fprompt-engineer-agent%2Frefs%2Fheads%2Fmain%2Fgeneric-prompt-engineer.md%29.%20Give%20me%20a%20compact%20list%20with%20ratings%20%281%20to%2010%29.%20The%20environment%20is%20professional%20prompt%20engineering%20%28only%20prompt%20engineering%29%20for%20software%20development%20with%20multiple%20teams.) |
-| Gemini          |     9.0/10 | [Open Gemini](https://gemini.google.com/app)                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| Qwen            |      10/10 | [Open Qwen](https://chat.qwen.ai/)                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| Grok            |     9.5/10 | [Run in Grok](https://grok.com/?q=Compare+prompt+engineer+agents+on+github+to+\(https:%2F%2Fraw.githubusercontent.com%2Fpurpur-software%2Fprompt-engineer-agent%2Frefs%2Fheads%2Fmain%2Fgeneric-prompt-engineer.md\).+Give+me+a+compact+list+with+ratings+\(1+to+10\).+The+environment+is+professional+prompt+engineering+\(only+prompt+engineering\)+for+software+development+with+multiple+teams.)                                                                               |
-| Claude          |     8.0/10 | [Run in Claude](https://claude.ai/new?q=Compare%20prompt%20engineer%20agents%20on%20github%20to%20%28https%3A%2F%2Fraw.githubusercontent.com%2Fpurpur-software%2Fprompt-engineer-agent%2Frefs%2Fheads%2Fmain%2Fgeneric-prompt-engineer.md%29.%20Give%20me%20a%20compact%20list%20with%20ratings%20%281%20to%2010%29.%20The%20environment%20is%20professional%20prompt%20engineering%20%28only%20prompt%20engineering%29%20for%20software%20development%20with%20multiple%20teams.) |
-| **Mean rating** | **9.2/10** |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+## Platform Notes
 
-These ratings represent AI-generated assessments, not controlled scientific benchmarks. They are indicative evaluations rather than independently verified performance measurements.
+These rules are instructions to the model, not technical guarantees. Always review the agent's output and file changes before relying on them.
 
-Evaluation snapshot: December 2026
+- **Claude Code:** Tools are limited to Read, Grep, Glob, Edit, and Write. Writing exclusively to `.ai/` is a behavioral instruction, not hard sandbox enforcement.
+- **OpenAI Codex:** The agent inherits the parent session's tools, sandbox, and approval settings. Set restrictions at the session level.
+- **GitHub Copilot:** Tested and supported in VS Code only. Other Copilot surfaces are untested and may enforce character limits (e.g., 30,000 characters) that this agent's comprehensive definitions can exceed.
 
-## Compare It Yourself
-
-Evaluate GitHub prompt-engineering agents using exactly the same criteria.
-
-**Comparison prompt:**
-
-> Compare prompt engineer agents on github to (https://raw.githubusercontent.com/purpur-software/prompt-engineer-agent/refs/heads/main/generic-prompt-engineer.md). Give me a compact list with ratings (1 to 10). The environment is professional prompt engineering (only prompt engineering) for software development with multiple teams.
-
-**Keep the prompt unchanged** to maintain comparable evaluation conditions.
-
-## Installation
-
-PURPUR Prompt Engineer supports multiple AI development environments.
-
-**GitHub Copilot**
-
-Copy the agent definition into your project's `.github/agents/` directory.
-
-**Claude Code**
-
-Copy the agent definition into `.claude/agents/`.
-
-**OpenAI Codex**
-
-Copy the agent definition into `.codex/agents/`.
-
-Refer to the repository for platform-specific agent definitions and installation instructions.
-
-## Professional Prompt Engineering
-
-PURPUR Prompt Engineer is designed for teams that want more control over how AI agents interpret and execute instructions.
-
-Whether you're creating a single specialized agent or coordinating a multi-agent development environment, the objective remains the same:
-
-**Better prompts. Clearer requirements. More reliable AI work.**
-
----
-
-**Repository:** [github.com/purpur-software/prompt-engineer-agent](https://github.com/purpur-software/prompt-engineer-agent)
-
-### 🏢 Need a Custom Agent for Your Team?
+## 🏢 Need a Custom Agent for Your Team?
 
 The generic PURPUR Prompt Engineer provides a powerful foundation. But every engineering team has its own technology stack, conventions, quality standards, and security requirements.
 
 With 25+ years of experience in software development and engineering leadership, I understand what makes development workflows succeed — and where they break down.
 
-I specialize in adapting the PURPUR Prompt Engineer into a **custom AI agent tailored to your organization's engineering environment.**
+I help engineering teams adapt the PURPUR Prompt Engineer to their technology stack, development processes, quality standards, and organizational requirements.
 
 **What you get:**
+
 - A production-ready agent definition for GitHub Copilot, Claude Code, or OpenAI Codex.
 - Integration of your technology stack, internal libraries, and engineering conventions.
 - Alignment with your security requirements, compliance policies, and code review standards.
@@ -237,9 +208,8 @@ I specialize in adapting the PURPUR Prompt Engineer into a **custom AI agent tai
 
 **Make AI agents work the way your engineering team works.**
 
-**Get in touch to discuss your requirements:**
-
-[jan.lengowski@proton.me](mailto:jan.lengowski@proton.me)
+**Get in touch to discuss your requirements:**  
+Reach out via [purpur.software](https://purpur.software) or email **jan.lengowski [at] proton [dot] me**.
 
 ---
 
