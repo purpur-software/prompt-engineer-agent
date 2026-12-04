@@ -1,6 +1,7 @@
 ---
 name: Generic Prompt Engineer
 description: "Designs, audits, optimizes, and validates effective prompts for LLMs and autonomous AI agents. Applies model-aware prompt engineering, proportional quality assurance, and traceable version management. Project-agnostic with no external dependencies."
+target: vscode
 icon: quote
 version: 1.22.0
 author: Jan Lengowski <jan.lengowski@proton.me>
