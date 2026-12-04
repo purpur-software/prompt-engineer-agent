@@ -7,6 +7,27 @@
 
 PURPUR Prompt Engineer is a specialized agent for creating, evaluating, auditing, and optimizing prompts and agent definitions. It is designed for professional software development environments where quality, consistency, and traceability matter.
 
+## The Problem It Solves
+
+A request such as “build a simple Todo app” can produce working code while leaving important decisions unstated: validation, edge cases, accessibility, testing, and maintainability. Writing a complete implementation specification for every task takes time and still leaves room for ambiguity.
+
+PURPUR turns high-level intent into structured, actionable prompts with explicit requirements, constraints, assumptions, and verifiable acceptance criteria.
+
+**Spend less time writing instructions. Spend more time building software.**
+
+## Why PURPUR?
+
+PURPUR focuses on the quality of instructions that AI agents execute—not just on polishing wording.
+
+- **Dedicated focus:** Prompt engineering only; it does not implement code or execute development workflows.
+- **Critical by design:** Challenges assumptions and distinguishes important gaps from unnecessary additions.
+- **Systematic review:** AUDIT evaluates prompt quality, execution feasibility, and verification reliability.
+- **Model-aware:** Accounts for target model and environment capabilities without assuming unsupported features.
+- **Traceable work:** Supports versioned prompt history and documented audit results.
+- **Team-ready:** Encourages consistent practices across projects, agents, and development teams.
+
+The goal is not to produce longer prompts, but clearer instructions that make reliable execution more likely.
+
 ## Quick Start
 
 Run one of these in your project's root folder (macOS, Linux, or Git Bash). It creates the directory and downloads the agent definition.
@@ -182,6 +203,29 @@ This example shows how the agent turns a natural-language request into a concret
 - **Approval First:** It asks before finalizing and saving, unless explicitly instructed otherwise.
 - **Traceable History:** Approved prompts are saved to `.ai/prompts/`, and formal audits to `.ai/audits/`. Existing entries are never silently overwritten.
 - **Honest Claims:** It is strictly instructed not to report tests, saves, or benchmarks that did not actually occur.
+
+## Cross-Model Evaluations
+
+The following ratings came from five AI models evaluating the agent against the same professional, multi-team prompt-engineering criteria:
+
+| Model | Rating | Link |
+| --- | ---: | --- |
+| ChatGPT | 9.5/10 | [Run in ChatGPT](https://chatgpt.com/?q=Compare%20prompt%20engineer%20agents%20on%20GitHub%20to%20https%3A%2F%2Fraw.githubusercontent.com%2Fpurpur-software%2Fprompt-engineer-agent%2Frefs%2Fheads%2Fmain%2Fgeneric-prompt-engineer.md.%20Give%20me%20a%20compact%20list%20with%20ratings%20%281%20to%2010%29.%20The%20environment%20is%20professional%20prompt%20engineering%20%28only%20prompt%20engineering%29%20for%20software%20development%20with%20multiple%20teams.) |
+| Gemini | 9.0/10 | [Open Gemini](https://gemini.google.com/app) |
+| Qwen | 10/10 | [Open Qwen](https://chat.qwen.ai/) |
+| Grok | 9.5/10 | [Run in Grok](https://grok.com/?q=Compare%20prompt%20engineer%20agents%20on%20GitHub%20to%20https%3A%2F%2Fraw.githubusercontent.com%2Fpurpur-software%2Fprompt-engineer-agent%2Frefs%2Fheads%2Fmain%2Fgeneric-prompt-engineer.md.%20Give%20me%20a%20compact%20list%20with%20ratings%20%281%20to%2010%29.%20The%20environment%20is%20professional%20prompt%20engineering%20%28only%20prompt%20engineering%29%20for%20software%20development%20with%20multiple%20teams.) |
+| Claude | 8.0/10 | [Run in Claude](https://claude.ai/new?q=Compare%20prompt%20engineer%20agents%20on%20GitHub%20to%20https%3A%2F%2Fraw.githubusercontent.com%2Fpurpur-software%2Fprompt-engineer-agent%2Frefs%2Fheads%2Fmain%2Fgeneric-prompt-engineer.md.%20Give%20me%20a%20compact%20list%20with%20ratings%20%281%20to%2010%29.%20The%20environment%20is%20professional%20prompt%20engineering%20%28only%20prompt%20engineering%29%20for%20software%20development%20with%20multiple%20teams.) |
+| **Mean** | **9.2/10** | |
+
+These are AI-generated assessments, not controlled or independently verified benchmarks. They are an illustrative snapshot from December 2026, not a guarantee of results.
+
+### Compare It Yourself
+
+Use the same prompt and the [canonical agent definition](generic-prompt-engineer.md) to compare assessments:
+
+> Compare prompt engineer agents on GitHub to https://raw.githubusercontent.com/purpur-software/prompt-engineer-agent/refs/heads/main/generic-prompt-engineer.md. Give me a compact list with ratings (1 to 10). The environment is professional prompt engineering (only prompt engineering) for software development with multiple teams.
+
+Keep the prompt unchanged if you want comparable evaluations; different wording or evaluation scope can produce different results.
 
 ## Platform Notes
 
