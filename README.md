@@ -5,7 +5,7 @@
 
 **Professional prompt engineering for reliable AI agent workflows.**
 
-PURPUR Prompt Engineer is a specialized agent for creating, evaluating, auditing, and optimizing prompts and agent definitions. It is designed for professional software development environments where quality, consistency, and traceability matter.
+Vendor-independent Prompt Engineer Agent for Claude Code, Codex, and GitHub Copilot. Create, audit, optimize, and benchmark LLM prompts for reliable AI agent execution.
 
 ## The Problem It Solves
 
