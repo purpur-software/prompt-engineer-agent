@@ -206,6 +206,25 @@ This example shows how the agent turns a natural-language request into a concret
 - **Traceable History:** Approved prompts are saved to `.ai/prompts/`, and formal audits to `.ai/audits/`. Existing entries are never silently overwritten.
 - **Honest Claims:** It is strictly instructed not to report tests, saves, or benchmarks that did not actually occur.
 
+## Real-World Examples
+
+See what professional prompt engineering looks like in practice.
+
+The [`examples/`](examples/) directory contains a complete, realistic prompt engineering workflow:
+
+**Last Login Tracking Feature**
+
+A seemingly well-written software development prompt goes through the complete engineering cycle:
+
+1. **Original Prompt** — A realistic feature request with subtle but consequential gaps.
+2. **AUDIT** — A structured evaluation identifying ambiguities, security risks, missing requirements, and verification weaknesses.
+3. **OPTIMIZE** — A significantly improved prompt addressing the identified findings.
+4. **Final AUDIT** — An independent reassessment verifying improvements and identifying remaining issues.
+
+The example demonstrates how PURPUR Prompt Engineer goes beyond rewriting instructions: it systematically evaluates, improves, and validates prompts for reliable execution by AI agents.
+
+[Explore the complete example →](examples/)
+
 ## Independent AI Assessments
 
 To ensure this agent meets professional engineering standards, it was evaluated by five leading AI models using a standardized, multi-team prompt engineering criteria. 
