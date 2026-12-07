@@ -5,7 +5,7 @@
 
 **Professional prompt engineering for reliable AI agent workflows.**
 
-Vendor-independent Prompt Engineer Agent for Claude Code, Codex, and GitHub Copilot. Create, audit, optimize, and benchmark LLM prompts for reliable AI agent execution.
+Prompt Engineer Agent for Claude Code, Codex, and GitHub Copilot. Create, audit, optimize, and benchmark LLM prompts for reliable AI agent execution. Vendor independent and project agnostic.
 
 ## The Problem It Solves
 
